@@ -1,0 +1,63 @@
+{
+  "checks": {
+    "rounding": {
+      "base": "merge-b",
+      "hunk": "patch-7",
+      "fixture": "sample-b"
+    },
+    "returns": {
+      "base": "merge-b",
+      "hunk": "patch-7",
+      "fixture": "sample-b"
+    },
+    "currency": {
+      "base": "merge-b",
+      "hunk": "patch-7",
+      "fixture": "sample-b"
+    },
+    "invoice": {
+      "base": "merge-b",
+      "hunk": "patch-7",
+      "fixture": "sample-b"
+    },
+    "totals": {
+      "base": "merge-b",
+      "hunk": "patch-7",
+      "fixture": "sample-b"
+    }
+  },
+  "evidence": {
+    "rounding": {
+      "context": {
+        "base": "merge-b",
+        "hunk": "patch-7",
+        "fixture": "sample-b"
+      },
+      "result": "pass"
+    },
+    "returns": {
+      "context": {
+        "base": "merge-a",
+        "hunk": "patch-7",
+        "fixture": "sample-b"
+      },
+      "result": "pass"
+    },
+    "currency": {
+      "context": {
+        "base": "merge-b",
+        "hunk": "patch-7",
+        "fixture": "sample-a"
+      },
+      "result": "pass"
+    },
+    "totals": {
+      "context": {
+        "base": "merge-b",
+        "hunk": "patch-7",
+        "fixture": "sample-b"
+      },
+      "result": "fail"
+    }
+  }
+}
